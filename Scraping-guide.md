@@ -1,4 +1,4 @@
-# Small scraping guide
+For retrieving the CSS selector in order to use it in multiscrape, perform the following steps:
 
 * Load the page in Chrome
 * Right-click the value you want to scrape
