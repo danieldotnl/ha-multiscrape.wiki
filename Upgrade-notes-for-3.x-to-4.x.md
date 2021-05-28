@@ -3,6 +3,7 @@ This made it possible introduce a binary sensor that is working on the same sing
 It also supports all connectivity features of the rest platform: https://www.home-assistant.io/integrations/rest/
 
 Becoming an integration means that the configuration changed as well. You now need to specify your sensors as part of the multiscrape integration.
+If you don't want to re-add your sensors to lovelace, use the old selector ids (like version and releasedate below) as the new name of the sensor.
 
 Old configuration:
 
@@ -39,5 +40,4 @@ multiscrape:
         select: ".current-version > h1:nth-child(1)"
         value_template: '{{ (value.split(":")[1]) | trim == "2021.6.0" }}'
 ```
-
 Please check the rest integration page for more details. All fields in there apply except 'json_attributes' and 'json_attributes_path'.
