@@ -17,6 +17,8 @@ multiscrape:
         name: scraped-value-after-form-submit
 ```
 
+The form_submit/input fields will be used to fill the <input> elements of the form.
+
 # Form submit flow
 
 Obviously, when there is not a form_submit entry in the configuration, no form will be submitted. If it exists, the form will always be submitted after startup. By default it will be submitted before **each** scraping action (in the scan interval).
