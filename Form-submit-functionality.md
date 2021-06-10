@@ -1,6 +1,6 @@
 # Example configuration
 
-```
+```yaml
 multiscrape:
   - resource: 'https://thepagewiththedatathatyouwant.com'
     scan_interval: 30
