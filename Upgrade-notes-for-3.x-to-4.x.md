@@ -30,10 +30,12 @@ multiscrape:
   - resource: https://www.home-assistant.io
     scan_interval: 3600
     sensor:
-      - name: Latest version
+      - unique_id: version
+        name: Latest version
         select: ".current-version > h1:nth-child(1)"
         value_template: '{{ (value.split(":")[1]) }}'
-      - name: Release date
+      - unique_id: releasedate
+        name: Release date
         select: ".release-date"
     binary_sensor:
       - name: Latest version == 2021.6.0
