@@ -27,7 +27,8 @@ New configuration (including a new binary_sensor):
 
 ```yaml
 multiscrape:
-  - resource: https://www.home-assistant.io
+  - name: home assistant scraper
+    resource: https://www.home-assistant.io
     scan_interval: 3600
     sensor:
       - unique_id: version
