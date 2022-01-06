@@ -11,7 +11,7 @@ multiscrape:
       input:
         username: abc@def.com
         password: '12345678'
-        extra: field
+        extra: optional-extra-fields-to-submit
     sensor:
       - select: 'td.mydata:nth-child(1) > a:nth-child(1)'
         name: scraped-value-after-form-submit
