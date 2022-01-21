@@ -22,7 +22,7 @@ The form_submit/input fields will be used to fill the <input> elements of the fo
 # Form submit flow
 
 Obviously, when there is not a form_submit entry in the configuration, no form will be submitted. If it exists, the form will always be submitted after startup. By default it will be submitted before **each** scraping action (in the scan interval).
-Most forms used for authentication will only need to be submitted once. You can then set ```submit_once: True```. The site will probably set a cookie in the session. and the sessions are reused between all scraping requests. This will save a lot of requests.
+Most forms used for authentication will only need to be submitted once. You can then set ```submit_once: True```. The site will probably set a cookie in the session. The sessions are reused between all scraping requests. This will save a lot of requests.
 If one sensor gives a scraping error, by default multiscrape will try to resubmit the form on the next try. You can disable this behaviour by setting ```resubmit_on_error: False```.
 
 ## Loading the form
