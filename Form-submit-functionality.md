@@ -11,13 +11,12 @@ multiscrape:
       input:
         username: abc@def.com
         password: '12345678'
-        extra: optional-extra-fields-to-submit
     sensor:
       - select: 'td.mydata:nth-child(1) > a:nth-child(1)'
         name: scraped-value-after-form-submit
 ```
 
-The form_submit/input fields will be used to fill the <input> elements of the form.
+Update: It is now also possible to just submit the form without scraping it. You can do this by omitting the `form_submit>select`. The input fields will then be submitted to the `form_submit>resource` url. 
 
 # Form submit flow
 
@@ -32,7 +31,7 @@ If the form can **not** be found on the page, the form will be skipped and we co
 
 ## Filling the form
 
-All input fields from the form are loaded and merged with the inputs given in the configuration. If a field exists in both, the value will be assigned. If only in the config, it will be added to be submitted as well.
+All <input> fields from the form are loaded and merged with the input fields given in the configuration. If a field exists in both, the value will be assigned. If only in the config, it will be added to be submitted as well.
 
 ## Submitting the form
 
